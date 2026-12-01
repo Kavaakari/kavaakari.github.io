@@ -736,6 +736,11 @@ p {
   flex-direction: column;
   row-gap: var(--space-sm);
 }
+.projects__card {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1.375rem, calc(1.110915493rem + 1.1267605634vw), 2.125rem);
+}
 
 .project-card {
   display: flex;

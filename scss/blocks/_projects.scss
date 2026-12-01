@@ -6,6 +6,10 @@
     flex-direction: column;
     row-gap: var(--space-sm);
   }
+
+  &__card {
+    @include flex-column(fluid(22, 34, 375, 1440))
+  }
 }
 
 .project-card {
