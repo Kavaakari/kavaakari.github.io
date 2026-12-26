@@ -1,0 +1,11 @@
+@use '../helpers' as *;
+
+.footer {
+  border-top: var(--border);
+
+  &__content {
+    @include flex-column(fluid(8, 16));
+    text-align: center;
+    padding-block: fluid(16, 32);
+  }
+}

@@ -1,0 +1,83 @@
+@use '../helpers' as *;
+
+.experience {
+  &__cards {
+    @include flex-column(fluid(24, 32));
+  }
+
+  &__card {
+    @include flex-column(rem(16));
+  }
+
+  &__header {
+    display: grid;
+    align-items: center;
+    grid-template-areas: 
+      "commit time"
+      "path path";
+    gap: rem(8);
+    font-size: rem(12);
+    padding-bottom: rem(8);
+    border-bottom: var(--border);
+
+    @include tablet-up {
+      grid-template-areas: "commit path time";
+      grid-template-columns: max-content 1fr auto;
+    }
+  }
+
+  &__commit {
+    grid-area: commit;
+  }
+
+  &__path {
+    grid-area: path;
+    justify-self: start;
+    padding: rem(2) rem(8);
+    border: var(--border);
+    border-radius: var(--border-radius);
+    background-color: var(--color-background);
+  }
+
+  &__time {
+    grid-area: time;
+    text-align: right;
+  }
+
+  &__content {
+    @include flex-column(rem(4));
+  }
+
+  &__description {
+    position: relative;
+    padding-left: rem(16);
+    font-size: fluid(14, 16);
+    color: var(--color-white-muted);
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      background-color: currentColor;
+    }
+
+    &::before {
+      width: rem(7);
+      height: rem(1);
+      left: 0;
+      top: calc(0.5lh - rem(0.5));
+    }
+
+    &::after {
+      width: rem(1);
+      height: rem(7);
+      left: rem(3);
+      top: calc(0.5lh - rem(3.5));
+    }
+  }
+
+  &__stacks {
+    border-top: var(--border);
+    padding-top: rem(12);
+  }
+}

@@ -1,0 +1,86 @@
+@use '../helpers' as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  padding-block: fluid(12, 24);
+  border-bottom: var(--border);
+  background-color: var(--color-background);
+
+  &__container {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: fluid(16, 24);
+
+    @include tablet-down {
+      grid-template-columns: 1fr auto;
+    }
+  }
+  
+  &__logo {
+    display: flex;
+    align-items: center;
+    justify-self: start;
+    column-gap: rem(16);
+    
+    transition: transform .3s ease;
+    
+    @include hover {
+      transform: scale(1.05);
+    }
+  }
+
+  &__status {
+    display: flex;
+    align-items: center;
+    justify-self: end;
+    font-size: fluid(12, 16);
+    
+    column-gap: rem(8);
+    padding: rem(6) rem(12);
+    border: var(--border);
+    border-radius: var(--border-radius);
+
+    @include tablet-down {
+      align-self: start;
+    }
+  }
+
+  &__dot {
+    width: rem(6);
+    height: rem(6);
+    border-radius: 50%;
+    background-color: var(--color-green);
+    animation: pulse 1.2s infinite ease-out;
+  }
+
+  &__text {
+    color: var(--color-white-muted);
+  }
+
+  &__burger {
+    display: none;
+
+    @include tablet-down {
+      display: block;
+    }
+  }
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 
+    color-mix(in srgb, var(--color-green) 0%, transparent);
+  }
+
+  70% {
+    box-shadow: 0 0 0 rem(4) 
+      color-mix(in srgb, var(--color-green) 25%, transparent);
+  }
+
+  100% {
+    box-shadow: 0 0 0 rem(5) transparent;
+  }
+}

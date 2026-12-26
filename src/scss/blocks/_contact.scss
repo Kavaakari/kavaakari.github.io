@@ -1,0 +1,54 @@
+@use '../helpers' as *;
+
+.contact {
+  &__content {
+    display: grid;
+    align-items: center;
+    grid-template-columns: minmax(0, 1fr);
+    gap: fluid(16, 32);
+
+    @include tablet-up {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  &__header {
+    @include flex-column(fluid(4, 8));
+    font-family: var(--font-second);
+  }
+
+  &__title {
+    font-size: fluid(24, 32);
+  }
+
+  &__wrapper {
+    @include flex-column(fluid(8, 16));
+  }
+
+  &__copy {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: fluid(6, 12);
+
+    @include tablet-down {
+      align-self: center;
+    }
+  }
+
+  &__links {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: rem(8);
+  }
+
+  &__item {
+    display: grid;
+    justify-self: stretch;
+  }
+
+  &__link {
+    display: flex;
+    justify-content: space-between;
+  }
+
+}

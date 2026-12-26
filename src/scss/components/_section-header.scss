@@ -1,0 +1,28 @@
+@use '../helpers' as *;
+
+.section-header {
+  display: flex;
+  flex-direction: column;
+  gap: rem(16);
+  padding-bottom: rem(16);
+  margin-bottom: fluid(24, 32);
+  border-bottom: var(--border);
+
+  @include tablet-up {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__title {
+    display: flex;
+    column-gap: rem(14);
+    text-transform: uppercase;
+  }
+
+  &__index,
+  &__divider,
+  &__meta {
+    color: var(--color-white-muted);
+  }
+}

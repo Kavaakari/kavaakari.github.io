@@ -3,38 +3,46 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vladyslav Petruk | Frontend Developer</title>
   <meta
     name="description"
     content="Vladyslav Petruk - Frontend Developer specializing in responsive websites. Explore my projects, professional experience, and technical skills."
   >
-  <meta name="theme-color" content="#0e0820">
+  <meta name="theme-color" content="#08090B">
   <link rel="canonical" href="https://kavaakari.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Vladyslav Petruk Portfolio">
+  <meta property="og:url" content="https://kavaakari.github.io/">
   <meta property="og:title" content="Vladyslav Petruk | Frontend Developer">
   <meta
     property="og:description"
     content="Explore my frontend projects, professional experience, and technical skills."
   >
-  <meta property="og:url" content="https://kavaakari.github.io/">
-  <meta property="og:site_name" content="Vladyslav Petruk Portfolio">
   <meta
     property="og:image"
-    content="https://kavaakari.github.io/image/og-preview.jpg"
+    content="https://kavaakari.github.io/image/og-preview.webp"
   >
+  <meta property="og:image:type" content="image/webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:type" content="image/jpeg">
+  <meta
+    property="og:image:alt"
+    content="Vladyslav Petruk - Frontend Developer portfolio preview"
+  >
   <meta name="twitter:card" content="summary_large_image">
   <meta
     name="twitter:image"
-    content="https://kavaakari.github.io/image/og-preview.jpg"
+    content="https://kavaakari.github.io/image/og-preview.webp"
   >
-  <link rel="icon" href="image/favicons/favicon.ico" sizes="any">
-  <link rel="icon" href="image/favicons/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="image/favicons/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/main.css">
-  <title>Vladyslav Petruk - Frontend Developer</title>
+  <meta
+    name="twitter:image:alt"
+    content="Vladyslav Petruk - Frontend Developer portfolio preview"
+  >
+  <link rel="icon" href="/image/favicons/favicon.ico" sizes="any">
+  <link rel="icon" href="/image/favicons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/image/favicons/apple-touch-icon.png">
+  <script type="module" src="/src/scripts/main.js"></script>
 </head>
 <body>
   <header class="header">
@@ -44,11 +52,11 @@
         href="#home"
       >
         <img
-          class="header__logo-icon"
-          src="image/logo/logo.png"
+          class="header__icon"
+          src="/image/logo/logo.svg"
           alt="Vladyslav Petruk - Home"
-          width="50"
-          height="50"
+          width="45"
+          height="45"
         />
       </a>
       <button
@@ -66,17 +74,15 @@
             <li class="menu__item">
               <a
                 class="menu__link"
-                href="#home"
-              >
-               Home
-              </a>
-            </li>
-            <li class="menu__item">
-              <a
-                class="menu__link"
                 href="#projects"
               >
-               Projects
+                <span
+                  class="menu__number"
+                  aria-hidden="true"
+                >
+                  [01] //
+                </span>
+                Projects
               </a>
             </li>
             <li class="menu__item">
@@ -84,7 +90,13 @@
                 class="menu__link"
                 href="#experience"
               >
-               Experience
+                <span
+                  class="menu__number"
+                  aria-hidden="true"
+                >
+                  [02] //
+                </span> 
+                Experience
               </a>
             </li>
             <li class="menu__item">
@@ -92,7 +104,13 @@
                 class="menu__link"
                 href="#skills"
               >
-               Skills
+                <span
+                  class="menu__number"
+                  aria-hidden="true"
+                >
+                  [03] //
+                </span>
+                Skills
               </a>
             </li>
             <li class="menu__item">
@@ -100,13 +118,19 @@
                 class="menu__link"
                 href="#contact"
               >
-               Contact
+                <span
+                  class="menu__number"
+                  aria-hidden="true"
+                >
+                  [04] //
+                </span>
+                Contact
               </a>
             </li>
           </ul>
         </nav>
         <div class="header__status">
-          <span class="header__dot"></span>
+          <span class="header__dot" aria-hidden="true"></span>
           <span class="header__text">Available for work</span>
         </div>
       </div>
@@ -116,681 +140,618 @@
     <section class="hero section-padding-y" id="home">
       <div class="hero__container container">
         <div class="hero__content">
-          <div class="hero__badge badge">
-            <span class="hero__dot"></span>
-            <span class="hero__city">Irpin, Ukraine</span>
-            <span class="hero__divider" aria-hidden="true">/</span>
-            <span class="hero__role">Frontend Developer</span>
+          <div class="hero__top">
+            <div class="hero__badge badge">
+              <span class="hero__dot" aria-hidden="true"></span>
+              <span class="hero__city">Irpin, Ukraine</span>
+              <span class="hero__divider" aria-hidden="true">/</span>
+              <span class="hero__role">Frontend Developer</span>
+            </div>
+            <div class="hero__viewport badge" aria-hidden="true"></div>
           </div>
           <div class="hero__main">
             <h1 class="hero__title">
-              Hello! My name is
-              <span class="hero__title-accent">Vladyslav Petruk</span>
+              <span class="hero__accent">Hello! My name is</span>
+              Vladyslav Petruk
             </h1>
             <p class="hero__typewriter">
               <span class="hero__text" aria-hidden="true"></span>
-              <span class="visually-hidden">I'm a frontend developer. I can do some great things for you.</span>
+              <span class="visually-hidden">I'm a frontend developer. Crafting responsive, user-focused web experiences.</span>
             </p>
           </div>
+          <ul class="hero__widgets" role="list">
+            <li class="hero__widget">
+              <div class="hero__bar">
+                <span class="hero__command">$ cat ~/developer.json</span>
+                <span class="hero__meta">[LF | JSON]</span>
+              </div>
+<pre class="hero__pre"><code class="hero__code"><span class="hero__number" aria-hidden="true">01</span>  {
+<span class="hero__number" aria-hidden="true">02</span>     <span class="hero__prop">"name":</span> "Vladyslav",
+<span class="hero__number" aria-hidden="true">03</span>     <span class="hero__prop">"role":</span> "Frontend Developer",
+<span class="hero__number" aria-hidden="true">04</span>     <span class="hero__prop">"commercial_exp":</span> "1 Year",
+<span class="hero__number" aria-hidden="true">05</span>     <span class="hero__prop">"status":</span> "Available for remote & freelance"
+<span class="hero__number" aria-hidden="true">06</span>  }</code></pre>
+            </li>
+            <li class="hero__widget">
+              <div class="hero__bar">
+                <span
+                  class="hero__prompt"
+                >
+                  kavaakari@dev:~$
+                </span>
+                <span class="hero__meta">[bash]</span>
+              </div>
+              <div class="hero__output" aria-live="polite"></div>
+              <form class="hero__form">
+                <input
+                  class="hero__input"
+                  type="text"
+                  aria-label="Enter command"
+                  placeholder="Enter command..."
+                  autocomplete="off"
+                  spellcheck="false"
+                />
+              </form>
+              <div class="hero__hints">
+                <button
+                  class="hero__hint badge"
+                  type="button"
+                  data-cmd="--stack"
+                >
+                  --stack
+                </button>
+                <button
+                  class="hero__hint badge"
+                  type="button"
+                  data-cmd="--status"
+                >
+                  --status
+                </button>
+                <button
+                  class="hero__hint badge"
+                  type="button"
+                  data-cmd="--contact"
+                >
+                  --contact
+                </button>
+                <button
+                  class="hero__hint badge"
+                  type="button"
+                  data-cmd="clear"
+                >
+                  clear
+                </button>
+              </div>
+            </li>
+          </ul>
           <div class="hero__action">
             <a
-              class="hero__projects"
+              class="hero__projects button"
               href="#projects"
             >
               View Projects
+              <img
+                class="hero__icon"
+                src="/image/icons/icon-arrow.svg"
+                alt=""
+                aria-hidden="true"
+                width="15"
+                height="15"
+              />
             </a>
             <a
-              class="hero__contact"
+              class="hero__contact button button--secondary"
               href="#contact"
             >
               Contact
             </a>
             <a
-              class="hero__resume"
-              href="assets/cv/Vladyslav_Petruk_Frontend_Developer.pdf"
+              class="hero__resume button button--secondary"
+              href="/cv/Vladyslav_Petruk_Frontend_Developer.pdf"
               target="_blank"
+              rel="noopener noreferrer"
             >
               Resume
+              <span class="visually-hidden">(opens in a new tab, pdf)</span>
             </a>
           </div>
         </div>
       </div>
     </section>
-    <section class="projects section-padding-y" id="projects">
+    <section class="projects section-padding-y" id="projects" aria-labelledby="projects-heading">
       <div class="projects__container container">
-        <div class="section-panel">
-          <div class="projects__header">
-            <h2 class="projects__title">
-              Selected Projects
-            </h2>
-            <p class="projects__subtitle">
-              Commercial and personal work built with semantic HTML, modular SCSS, and JavaScript.
+        <div class="section-header">
+          <h2 class="section-header__title" id="projects-heading">
+            <span class="section-header__index" aria-hidden="true">[01]</span>
+            <span class="section-header__divider" aria-hidden="true">//</span>
+            Selected Projects
+          </h2>
+          <div class="projects__filters" role="group" aria-label="Filter projects">
+            <button
+              class="projects__filter button"
+              type="button"
+              data-filter="all"
+              aria-pressed="true"
+              aria-controls="projects-cards"
+            >
+              <span aria-hidden="true">[</span>
+              all
+              <span aria-hidden="true">]</span>
+            </button>
+            <button
+              class="projects__filter button"
+              type="button"
+              data-filter="commercial"
+              aria-pressed="false"
+              aria-controls="projects-cards"
+            >
+              <span aria-hidden="true">[--</span>
+              commercial
+              <span aria-hidden="true">]</span>
+            </button>
+            <button
+              class="projects__filter button"
+              type="button"
+              data-filter="personal"
+              aria-pressed="false"
+              aria-controls="projects-cards"
+            >
+              <span aria-hidden="true">[--</span>
+              personal
+              <span aria-hidden="true">]</span>
+            </button>
+          </div>
+        </div>
+        <div class="visually-hidden" aria-live="polite" id="projects-status"></div>
+        <ul class="projects__cards" role="list" id="projects-cards">
+          <li class="projects__card card" data-project="personal">
+            <div class="projects__header">
+              <span class="projects__path">
+                ~/projects/little-learners/
+              </span>
+            </div>
+            <div class="projects__content">
+              <img
+                src="/image/projects/little-learners.webp"
+                alt="Little Learners main screen"
+                class="projects__image"
+                width="960"
+                height="600"
+                loading="lazy"
+              />
+              <p class="projects__type">
+                Personal Project
+              </p>
+              <div class="projects__text">
+                <h3 class="projects__name" id="website-little-learners">
+                  Little Learners
+                </h3>
+                <p class="projects__description">
+                  Responsive 6-page educational site featuring custom card filtering, native &lt;dialog&gt; modals, a burger menu, and scroll-reveal animations.
+                </p>
+              </div>
+              <ul class="stacks" role="list">
+                <li class="badge badge--stack">HTML5</li>
+                <li class="badge badge--stack">Sass (7-1)</li>
+                <li class="badge badge--stack">BEM</li>
+                <li class="badge badge--stack">Vanilla JS</li>
+                <li class="badge badge--stack">Swiper</li>
+                <li class="badge badge--stack">Vite</li>
+              </ul>
+            </div>
+            <div class="projects__footer">
+              <a
+                class="projects__link button"
+                aria-labelledby="website-little-learners website-little-learners-link-demo"
+                id="website-little-learners-link-demo"
+                href="https://kavaakari.github.io/little-learners/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Live Demo
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </a>
+              <a
+                class="projects__link button button--secondary"
+                aria-labelledby="website-little-learners website-little-learners-link-github"
+                id="website-little-learners-link-github"
+                href="https://github.com/Kavaakari/little-learners"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </a>
+            </div>
+          </li>
+          <li class="projects__card card" data-project="commercial">
+            <div class="projects__header">
+              <span class="projects__path">
+                ~/projects/aurora-craft/
+              </span>
+            </div>
+            <div class="projects__content">
+              <img
+                src="/image/projects/aurora-craft.webp"
+                alt="Aurora Craft main screen"
+                class="projects__image"
+                width="960"
+                height="600"
+                loading="lazy"
+              />
+              <p class="projects__type">
+                Commercial Project
+              </p>
+              <div class="projects__text">
+                <h3 class="projects__name" id="website-aurora-craft">
+                  Aurora Craft
+                </h3>
+                <p class="projects__description">
+                  Figma-to-code landing page featuring interactive navigation, modal windows, and a custom FAQ accordion.
+                </p>
+              </div>
+              <ul class="stacks" role="list">
+                <li class="badge badge--stack">HTML5</li>
+                <li class="badge badge--stack">SCSS (7-1)</li>
+                <li class="badge badge--stack">BEM</li>
+                <li class="badge badge--stack">Vanilla JS</li>
+              </ul>
+            </div>
+            <div class="projects__footer">
+              <a
+                class="projects__link button"
+                aria-labelledby="website-aurora-craft website-aurora-craft-link-demo"
+                id="website-aurora-craft-link-demo"
+                href="https://kavaakari.github.io/aurora-craft/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Live Demo
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </a>
+              <a
+                class="projects__link button button--secondary"
+                aria-labelledby="website-aurora-craft website-aurora-craft-link-github"
+                id="website-aurora-craft-link-github"
+                href="https://github.com/Kavaakari/aurora-craft"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="experience section-padding-y" id="experience" aria-labelledby="experience-heading">
+      <div class="experience__container container">
+        <div class="section-header">
+          <h2 class="section-header__title" id="experience-heading">
+            <span class="section-header__index" aria-hidden="true">[02]</span>
+            <span class="section-header__divider" aria-hidden="true">//</span>
+            Work Experience
+          </h2>
+          <span class="section-header__meta">02 roles // 2026</span>
+        </div>
+        <ul class="experience__cards" role="list">
+          <li class="experience__card card">
+            <div class="experience__header">
+              <span class="experience__commit">
+                commit d7a1b42
+              </span>
+              <span class="experience__path">
+                (HEAD &#x2192; main, freelance)
+              </span>
+              <span class="experience__time">
+                <time datetime="2026-10">Oct 2026</time>
+                - Present
+              </span>
+            </div>
+            <h3 class="experience__title">
+              Frontend Developer (Freelance)
+            </h3>
+            <ul class="experience__content" role="list">
+              <li class="experience__description">
+                Built responsive landings and multi-page sites from Figma (mobile-first from 320px).
+              </li>
+              <li class="experience__description">
+                Fixed layout bugs, mobile issues, forms, and scripts on live client sites.
+              </li>
+              <li class="experience__description">
+                Bundled assets, optimized page load speed, and deployed via FileZilla (FTP).
+              </li>
+            </ul>
+            <ul class="experience__stacks stacks" role="list">
+              <li class="badge badge--stack">
+                HTML5
+              </li>
+              <li class="badge badge--stack">
+                Sass / SCSS (7-1)
+              </li>
+              <li class="badge badge--stack">
+                Vite
+              </li>
+              <li class="badge badge--stack">
+                Vanilla JS
+              </li>
+              <li class="badge badge--stack">
+                FileZilla (FTP)
+              </li>
+            </ul>
+          </li>
+          <li class="experience__card card">
+            <div class="experience__header">
+              <span class="experience__commit">
+                commit e4c2f19
+              </span>
+              <span class="experience__path">
+                (origin/evoplay)
+              </span>
+              <span class="experience__time">
+                <time datetime="2026-02">Feb 2026</time>
+                -
+                <time datetime="2026-09">Sep 2026</time>
+              </span>
+            </div>
+            <h3 class="experience__title">
+              Frontend Developer - EvoPlay
+            </h3>
+            <ul class="experience__content" role="list">
+              <li class="experience__description">
+                Built 15+ Figma-to-code landings and promo pages with animations, audio, modals, and Swiper.js.
+              </li>
+              <li class="experience__description">
+                Updated 400+ websites and streamlined page editing with a workflow adopted team-wide.
+              </li>
+              <li class="experience__description">
+                Delivered 100% of planned tasks on tight deadlines, using AI tools to speed up development.
+              </li>
+            </ul>
+            <ul class="experience__stacks stacks" role="list">
+              <li class="badge badge--stack">
+                HTML5
+              </li>
+              <li class="badge badge--stack">
+                Sass / SCSS (7-1)
+              </li>
+              <li class="badge badge--stack">
+                Git
+              </li>
+              <li class="badge badge--stack">
+                Vanilla JS
+              </li>
+              <li class="badge badge--stack">
+                FileZilla (FTP)
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="skills section-padding-y" id="skills" aria-labelledby="skills-heading">
+      <div class="skills__container container">
+        <div class="section-header">
+          <h2 class="section-header__title" id="skills-heading">
+            <span class="section-header__index" aria-hidden="true">[03]</span>
+            <span class="section-header__divider" aria-hidden="true">//</span>
+            Technical Skills
+          </h2>
+          <span class="section-header__meta">tree ~/skills</span>
+        </div>
+        <dl class="skills__card card">
+          <div class="skills__row">
+            <dt class="skills__name">
+              Markup & Layout:
+            </dt>
+            <dd class="skills__content">
+              <ul class="skills__stacks stacks" role="list">
+                <li class="badge badge--stack">
+                  Semantic HTML5
+                </li>
+                <li class="badge badge--stack">
+                  CSS3
+                </li>
+                <li class="badge badge--stack">
+                  Flexbox & Grid
+                </li>
+                <li class="badge badge--stack">
+                  Responsive (Mobile First)
+                </li>
+                <li class="badge badge--stack">
+                  Cross-browser Layout
+                </li>
+              </ul>
+            </dd>
+          </div>
+          <div class="skills__row">
+            <dt class="skills__name">
+              Styling Architecture:
+            </dt>
+            <dd class="skills__content">
+              <ul class="skills__stacks stacks" role="list">
+                <li class="badge badge--stack">
+                  Sass / SCSS (7-1)
+                </li>
+                <li class="badge badge--stack">
+                  BEM
+                </li>
+                <li class="badge badge--stack">
+                  Fluid Typography
+                </li>
+              </ul>
+            </dd>
+          </div>
+          <div class="skills__row">
+            <dt class="skills__name">
+              JavaScript:
+            </dt>
+            <dd class="skills__content">
+              <ul class="skills__stacks stacks" role="list">
+                <li class="badge badge--stack">
+                  Vanilla JS (ES6+)
+                </li>
+                <li class="badge badge--stack">
+                  DOM Manipulation
+                </li>
+                <li class="badge badge--stack">
+                  IntersectionObserver
+                </li>
+                <li class="badge badge--stack">
+                  Swiper.js
+                </li>
+              </ul>
+            </dd>
+          </div>
+          <div class="skills__row">
+            <dt class="skills__name">
+              Tooling & Workflow:
+            </dt>
+            <dd class="skills__content">
+              <ul class="skills__stacks stacks" role="list">
+                <li class="badge badge--stack">
+                  Vite
+                </li>
+                <li class="badge badge--stack">
+                  Git / GitHub
+                </li>
+                <li class="badge badge--stack">
+                  Figma
+                </li>
+                <li class="badge badge--stack">
+                  Chrome DevTools
+                </li>
+                <li class="badge badge--stack">
+                  FileZilla (FTP)
+                </li>
+                <li class="badge badge--stack">
+                  Adobe Photoshop
+                </li>
+              </ul>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+    <section class="contact section-padding-y" id="contact" aria-labelledby="contact-heading">
+      <div class="contact__container container">
+        <div class="section-header">
+          <h2 class="section-header__title" id="contact-heading">
+            <span class="section-header__index" aria-hidden="true">[04]</span>
+            <span class="section-header__divider" aria-hidden="true">//</span>
+            Contact
+          </h2>
+          <span class="section-header__meta">ssh // online</span>
+        </div>
+        <div class="contact__content card">
+          <div class="contact__header">
+            <h3 class="contact__title">
+              Let's build something reliable.
+            </h3>
+            <p class="contact__description">
+              Available for remote frontend roles, responsive websites, and freelance projects.
             </p>
           </div>
-          <ul class="projects__cards">
-            <li class="projects__card">
-              <article class="project-card card">
-                <div class="project-card__preview">
-                  <a
-                    class="project-card__preview-link"
-                    href="https://kavaakari.github.io/little-learners/"
-                    target="_blank"
-                  >
-                    <img
-                      class="project-card__preview-image"
-                      src="image/projects/little-learners.webp"
-                      alt="Aurora Craft website preview"
-                      loading="lazy"
-                      width="420"
-                      height="317"
-                    />
-                  </a>
-                </div>
-                <div class="project-card__content">
-                  <span class="project-card__type badge">
-                    Personal Project
-                  </span>
-                  <h3 class="project-card__title">
-                    <a
-                      class="project-card__title-link"
-                      href="https://kavaakari.github.io/little-learners/"
-                      target="_blank"
-                    >
-                      Little Learners
-                    </a>
-                  </h3>
-                  <p class="project-card__description">
-                    Responsive 6-page educational center website built with HTML5, Sass (7-1), and Vanilla JS
-                  </p>
-                  <ul class="project-card__tech-list">
-                    <li class="project-card__tech-item icon">
-                      <img
-                        class="project-card__tech-icon"
-                        src="image/icons/icon-html.svg"
-                        alt="HTML5"
-                        width="26"
-                        height="26"
-                      />
-                    </li>
-                    <li class="project-card__tech-item icon">
-                      <img
-                        class="project-card__tech-icon"
-                        src="image/icons/icon-sass.svg"
-                        alt="Sass"
-                        width="26"
-                        height="26"
-                      />
-                    </li>
-                    <li class="project-card__tech-item icon">
-                      <img
-                        class="project-card__tech-icon"
-                        src="image/icons/icon-css.svg"
-                        alt="CSS"
-                        width="26"
-                        height="26"
-                      />
-                    </li>
-                    <li class="project-card__tech-item icon">
-                      <img
-                        class="project-card__tech-icon"
-                        src="image/icons/icon-js.svg"
-                        alt="JavaScript"
-                        width="26"
-                        height="26"
-                      />
-                    </li>
-                    <li class="project-card__tech-item icon">
-                      <img
-                        class="project-card__tech-icon"
-                        src="image/icons/icon-vite.svg"
-                        alt="JavaScript"
-                        width="26"
-                        height="26"
-                      />
-                    </li>
-                  </ul>
-                  <div class="project-card__source">
-                    <a
-                      class="project-card__source-link"
-                      href="https://github.com/Kavaakari/little-learners"
-                      target="_blank"
-                    >
-                      <img
-                        class="project-card__source-image"
-                        src="image/icons/icon-github.svg"
-                        alt=""
-                        width="26"
-                        height="26"
-                      />
-                      <span class="project-card__source-text">Source</span>
-                    </a>
-                  </div>
-                </div>
-              </article>
-              <article class="project-card card">
-                <div class="project-card__preview">
-                  <a
-                    class="project-card__preview-link"
-                    href="https://kavaakari.github.io/aurora-craft/"
-                    target="_blank"
-                  >
-                    <img
-                      class="project-card__preview-image"
-                      src="image/projects/aurora-craft.webp"
-                      alt="Aurora Craft website preview"
-                      loading="lazy"
-                      width="420"
-                      height="317"
-                    />
-                  </a>
-                </div>
-                <div class="project-card__content">
-                  <span class="project-card__type badge">
-                    Commercial Project
-                  </span>
-                  <h3 class="project-card__title">
-                    <a
-                      class="project-card__title-link"
-                      href="https://kavaakari.github.io/aurora-craft/"
-                      target="_blank"
-                    >
-                      Aurora Craft
-                    </a>
-                  </h3>
-                  <p class="project-card__description">
-                    A responsive landing page built from a Figma design, featuring interactive navigation, modal windows, and an FAQ section, with a focus on usability and cross-device compatibility.
-                  </p>
-                  <ul class="project-card__tech-list">
-                    <li class="project-card__tech-item icon">
-                      <img
-                        class="project-card__tech-icon"
-                        src="image/icons/icon-html.svg"
-                        alt="HTML5"
-                        width="26"
-                        height="26"
-                      />
-                    </li>
-                    <li class="project-card__tech-item icon">
-                      <img
-                        class="project-card__tech-icon"
-                        src="image/icons/icon-sass.svg"
-                        alt="Sass"
-                        width="26"
-                        height="26"
-                      />
-                    </li>
-                    <li class="project-card__tech-item icon">
-                      <img
-                        class="project-card__tech-icon"
-                        src="image/icons/icon-css.svg"
-                        alt="CSS"
-                        width="26"
-                        height="26"
-                      />
-                    </li>
-                    <li class="project-card__tech-item icon">
-                      <img
-                        class="project-card__tech-icon"
-                        src="image/icons/icon-js.svg"
-                        alt="JavaScript"
-                        width="26"
-                        height="26"
-                      />
-                    </li>
-                  </ul>
-                  <div class="project-card__source">
-                    <a
-                      class="project-card__source-link"
-                      href="https://github.com/Kavaakari/aurora-craft"
-                      target="_blank"
-                    >
-                      <img
-                        class="project-card__source-image"
-                        src="image/icons/icon-github.svg"
-                        alt=""
-                        width="26"
-                        height="26"
-                      />
-                      <span class="project-card__source-text">Source</span>
-                    </a>
-                  </div>
-                </div>
-              </article>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-    <section class="experience section-padding-y" id="experience">
-      <div class="experience__container container">
-        <div class="section-panel">
-          <div class="experience__header">
-            <h2 class="experience__title">
-              Work Experience
-            </h2>
+          <div class="contact__wrapper">
+            <div class="visually-hidden" aria-live="polite" id="email-status"></div>
+            <button
+              class="contact__copy button button--secondary"
+              type="button"
+            >
+              <span class="contact__email">vlad.petruk9@gmail.com</span>
+              <span class="contact__status badge">Copy</span>
+            </button>
+            <ul class="contact__links" role="list">
+              <li class="contact__item">
+                <a
+                  class="contact__link button button--secondary"
+                  href="https://www.linkedin.com/in/vladyslav-petruk-ua/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  LinkedIn
+                  <img
+                    class="contact__arrow"
+                    src="/image/icons/icon-arrow-white.svg"
+                    alt=""
+                    width="15"
+                    height="15"
+                  />
+                  <span class="visually-hidden">(opens in a new tab)</span>
+                </a>
+              </li>
+              <li class="contact__item">
+                <a
+                  class="contact__link button button--secondary"
+                  href="https://github.com/Kavaakari"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub
+                  <img
+                    class="contact__arrow"
+                    src="/image/icons/icon-arrow-white.svg"
+                    alt=""
+                    width="15"
+                    height="15"
+                  />
+                  <span class="visually-hidden">(opens in a new tab)</span>
+                </a>
+              </li>
+              <li class="contact__item">
+                <a
+                  class="contact__link button button--secondary"
+                  href="https://t.me/Kava_akari"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Telegram
+                  <img
+                    class="contact__arrow"
+                    src="/image/icons/icon-arrow-white.svg"
+                    alt=""
+                    width="15"
+                    height="15"
+                  />
+                  <span class="visually-hidden">(opens in a new tab)</span>
+                </a>
+              </li>
+              <li class="contact__item">
+                <a
+                  class="contact__link button button--secondary"
+                  href="/cv/Vladyslav_Petruk_Frontend_Developer.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Resume
+                  <img
+                    class="contact__arrow"
+                    src="/image/icons/icon-arrow-white.svg"
+                    alt=""
+                    width="15"
+                    height="15"
+                  />
+                  <span class="visually-hidden">(opens in a new tab, pdf)</span>
+                </a>
+              </li>
+            </ul>
           </div>
-          <ul class="experience__cards">
-            <li class="experience__card">
-              <article class="experience-card card">
-                <div class="experience-card__company">
-                  <h3 class="experience-card__company-title">
-                    <a
-                      class="experience-card__company-link"
-                      href="https://evoplay.com.ua/"
-                      target="_blank"
-                    >
-                    EvoPlay
-                    </a>
-                  </h3>
-                  <p class="experience-card__company-period badge">
-                    <time datetime="2026-02">Feb</time>
-                    <span>-</span>
-                    <time datetime="2026-09">Sep 2026</time>
-                  </p>
-                </div>
-                <div class="experience-card__details">
-                  <h4 class="experience-card__position">
-                    Frontend Developer
-                  </h4>
-                  <ul class="experience-card__duties">
-                    <li class="experience-card__duty">
-                      <p class="experience-card__duty-text">
-                        Developed responsive landing pages from scratch based on Figma designs using HTML, CSS, and Sass.
-                      </p>
-                    </li>
-                    <li class="experience-card__duty">
-                      <p class="experience-card__duty-text">
-                        Rebuilt and modernized existing websites, including legacy codebases, by restructuring layouts, fixing bugs, and implementing new features.
-                      </p>
-                    </li>
-                    <li class="experience-card__duty">
-                      <p class="experience-card__duty-text">
-                        Developed interactive UI components, including modals, navigation menus, sliders, and custom JavaScript functionality.
-                      </p>
-                    </li>
-                    <li class="experience-card__duty">
-                      <p class="experience-card__duty-text">
-                        Built websites using AI-powered development tools and visual website builders, combining prompt-based generation with manual customization.
-                      </p>
-                    </li>
-                  </ul>
-                </div>
-                <div class="experience-card__technologies">
-                  <h4 class="experience-card__technologies-title">
-                    Technologies
-                  </h4>
-                  <ul class="experience-card__technologies-list">
-                    <li class="experience-card__technologies-item icon">
-                      <img
-                        class="experience-card__technologies-icon"
-                        src="image/icons/icon-html.svg"
-                        alt="HTML5"
-                        width="26"
-                        height="26"
-                      />
-                    </li>
-                    <li class="experience-card__technologies-item icon">
-                      <img
-                        class="experience-card__technologies-icon"
-                        src="image/icons/icon-js.svg"
-                        alt="JavaScript"
-                        width="26"
-                        height="26"
-                      />
-                    </li>
-                    <li class="experience-card__technologies-item icon">
-                      <img
-                        class="experience-card__technologies-icon"
-                        src="image/icons/icon-sass.svg"
-                        alt="Sass"
-                        width="26"
-                        height="26"
-                      />
-                    </li>
-                    <li class="experience-card__technologies-item icon">
-                      <img
-                        class="experience-card__technologies-icon"
-                        src="image/icons/icon-css.svg"
-                        alt="CSS"
-                        width="26"
-                        height="26"
-                      />
-                    </li>
-                    <li class="experience-card__technologies-item icon">
-                      <img
-                        class="experience-card__technologies-icon"
-                        src="image/icons/icon-figma.svg"
-                        alt="Figma"
-                        width="26"
-                        height="26"
-                      />
-                    </li>
-                  </ul>
-                </div>
-              </article>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-    <section class="skills section-padding-y" id="skills">
-      <div class="skills__container container">
-        <div class="section-panel">
-          <div class="skills__header">
-            <h2 class="skills__title">
-              Skills
-            </h2>
-          </div>
-          <ul class="skills__cards">
-            <li class="skills__card card">
-              <div class="skills__card-header">
-                <span class="skills__card-icon-wrapper icon">
-                  <img
-                    class="skills__card-icon"
-                    src="image/icons/icon-html.svg"
-                    alt=""
-                    width="26"
-                    height="26"
-                  />
-                </span>
-                <h3 class="skills__card-title">
-                  HTML
-                </h3>
-              </div>
-              <p class="skills__card-description">
-                Semantic, accessible and well-structured markup.
-              </p>
-              <ul class="skills__badge-cards">
-                <li class="skills__badge-card">
-                  <span class="skills__badge-text badge">
-                    HTML
-                  </span>
-                </li>
-                <li class="skills__badge-card">
-                  <span class="skills__badge-text badge">
-                    Semantic
-                  </span>
-                </li>
-                <li class="skills__badge-card">
-                  <span class="skills__badge-text badge">
-                    Accessibility
-                  </span>
-                </li>
-              </ul>
-            </li>
-            <li class="skills__card card">
-              <div class="skills__card-header">
-                <span class="skills__card-icon-wrapper icon">
-                  <img
-                    class="skills__card-icon"
-                    src="image/icons/icon-css.svg"
-                    alt=""
-                    width="26"
-                    height="26"
-                  />
-                </span>
-                <h3 class="skills__card-title">
-                  CSS
-                </h3>
-              </div>
-              <p class="skills__card-description">
-                Modern layouts, responsive design and clean, maintainable styles.
-              </p>
-              <ul class="skills__badge-cards">
-                <li class="skills__badge-card">
-                  <span class="skills__badge-text badge">
-                    CSS
-                  </span>
-                </li>
-                <li class="skills__badge-card">
-                  <span class="skills__badge-text badge">
-                    Responsive
-                  </span>
-                </li>
-                <li class="skills__badge-card">
-                  <span class="skills__badge-text badge">
-                    Animation
-                  </span>
-                </li>
-              </ul>
-            </li>
-            <li class="skills__card card">
-              <div class="skills__card-header">
-                <span class="skills__card-icon-wrapper icon">
-                  <img
-                    class="skills__card-icon"
-                    src="image/icons/icon-sass.svg"
-                    alt=""
-                    width="26"
-                    height="26"
-                  />
-                </span>
-                <h3 class="skills__card-title">
-                  Sass
-                </h3>
-              </div>
-              <p class="skills__card-description">
-                Modular and scalable styles with a clear architecture.
-              </p>
-              <ul class="skills__badge-cards">
-                <li class="skills__badge-card">
-                  <span class="skills__badge-text badge">
-                    Mixins
-                  </span>
-                </li>
-                <li class="skills__badge-card">
-                  <span class="skills__badge-text badge">
-                    SCSS
-                  </span>
-                </li>
-                <li class="skills__badge-card">
-                  <span class="skills__badge-text badge">
-                    BEM
-                  </span>
-                </li>
-              </ul>
-            </li>
-            <li class="skills__card card">
-              <div class="skills__card-header">
-                <span class="skills__card-icon-wrapper icon">
-                  <img
-                    class="skills__card-icon"
-                    src="image/icons/icon-js.svg"
-                    alt=""
-                    width="26"
-                    height="26"
-                  />
-                </span>
-                <h3 class="skills__card-title">
-                  JavaScript
-                </h3>
-              </div>
-              <p class="skills__card-description">
-                Interactive interfaces and modern ES features.
-              </p>
-              <ul class="skills__badge-cards">
-                <li class="skills__badge-card">
-                  <span class="skills__badge-text badge">
-                    JavaScript
-                  </span>
-                </li>
-                <li class="skills__badge-card">
-                  <span class="skills__badge-text badge">
-                    DOM
-                  </span>
-                </li>
-                <li class="skills__badge-card">
-                  <span class="skills__badge-text badge">
-                    ES6+
-                  </span>
-                </li>
-              </ul>
-            </li>
-            <li class="skills__card card">
-              <div class="skills__card-header">
-                <span class="skills__card-icon-wrapper icon">
-                  <img
-                    class="skills__card-icon"
-                    src="image/icons/icon-git.svg"
-                    alt=""
-                    width="26"
-                    height="26"
-                  />
-                </span>
-                <h3 class="skills__card-title">
-                  Git
-                </h3>
-              </div>
-              <p class="skills__card-description">
-                Version control and collaborative development.
-              </p>
-              <ul class="skills__badge-cards">
-                <li class="skills__badge-card">
-                  <span class="skills__badge-text badge">
-                    Git
-                  </span>
-                </li>
-                <li class="skills__badge-card">
-                  <span class="skills__badge-text badge">
-                    GitHub
-                  </span>
-                </li>
-                <li class="skills__badge-card">
-                  <span class="skills__badge-text badge">
-                    Workflow
-                  </span>
-                </li>
-              </ul>
-            </li>
-            <li class="skills__card card">
-              <div class="skills__card-header">
-                <span class="skills__card-icon-wrapper icon">
-                  <img
-                    class="skills__card-icon"
-                    src="image/icons/icon-figma.svg"
-                    alt=""
-                    width="26"
-                    height="26"
-                  />
-                </span>
-                <h3 class="skills__card-title">
-                  Figma
-                </h3>
-              </div>
-              <p class="skills__card-description">
-                Working with design layouts and turning them into code.
-              </p>
-              <ul class="skills__badge-cards">
-                <li class="skills__badge-card">
-                  <span class="skills__badge-text badge">
-                    Figma
-                  </span>
-                </li>
-                <li class="skills__badge-card">
-                  <span class="skills__badge-text badge">
-                    Layouts
-                  </span>
-                </li>
-                <li class="skills__badge-card">
-                  <span class="skills__badge-text badge">
-                    Collaboration
-                  </span>
-                </li>
-              </ul>
-            </li>
-          </ul>
         </div>
       </div>
     </section>
   </main>
-  <footer class="footer section-padding-y" id="contact">
+  <footer class="footer">
     <div class="footer__container container">
-      <div class="section-panel">
-        <div class="footer__header">
-          <div class="footer__intro">
-            <h2 class="footer__title">
-              <span class="footer__title-accent">Let's work</span> together
-            </h2>
-            <p class="footer__description">
-              Have a project in mind or just want to say hello? Feel free to reach out!
-            </p>
-          </div>
-          <p class="footer__availability">
-            I'm open to new opportunities, collaborations and interesting projects. I'll get back to you as soon as possible.
-          </p>
-        </div>
-        <ul class="footer__cards">
-          <li class="footer__card">
-            <a
-              class="footer__card-link"
-              href="https://github.com/Kavaakari"
-              target="_blank"
-            >
-              <img
-                class="footer__card-image"
-                src="image/icons/icon-github.svg"
-                alt=""
-                width="36"
-                height="36"
-              />
-              <span class="footer__card-text">
-                GitHub
-              </span>
-            </a>
-          </li>
-          <li class="footer__card">
-            <a
-              class="footer__card-link"
-              href="https://www.linkedin.com/in/vladyslav-petruk-ua/"
-              target="_blank"
-            >
-              <img
-                class="footer__card-image"
-                src="image/icons/icon-linkedin.svg"
-                alt=""
-                width="36"
-                height="36"
-              />
-              <span class="footer__card-text">
-                LinkedIn
-              </span>
-            </a>
-          </li>
-          <li class="footer__card">
-            <a
-              class="footer__card-link"
-              href="mailto:vlad.petruk9@gmail.com"
-            >
-              <img
-                class="footer__card-image"
-                src="image/icons/icon-email.svg"
-                alt=""
-                width="36"
-                height="36"
-              />
-              <span class="footer__card-text">
-                Email
-              </span>
-            </a>
-          </li>
-        </ul>
-        <div class="footer__bottom">
-          <div class="footer__identity">
-            <p class="footer__name">
-              Vladyslav Petruk
-            </p>
-            <p class="footer__role">
-              Frontend Developer
-            </p>
-          </div>
-          <small class="footer__copyright">
-            © 2026 Vladyslav Petruk. All rights reserved.
-          </small>
-        </div>
+      <div class="footer__content">
+        <p class="footer__name">
+          Vladyslav Petruk // Kavaakari
+        </p>
+        <p class="footer__copyright">
+          © 2026 Vladyslav Petruk (Kavaakari). All rights reserved.
+        </p>
       </div>
     </div>
   </footer>
-  <script src="scripts/menu.js"></script>
-  <script src="scripts/typewriter.js"></script>
 </body>
 </html>

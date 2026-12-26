@@ -1,0 +1,27 @@
+@use '../helpers' as *;
+
+.skills {
+  &__card {
+    @include flex-column(null);
+    padding: 0;
+  }
+
+  &__row {
+    display: flex;
+    flex-direction: column;
+    gap: fluid(14, 20);
+    padding: rem(16) fluid(16, 24);
+
+    &:not(:last-child) {
+      border-bottom: var(--border);
+    }
+
+    @include tablet-up {
+      flex-direction: row;
+    }
+  }
+
+  &__name {
+    font-size: fluid(14, 16);
+  }
+}

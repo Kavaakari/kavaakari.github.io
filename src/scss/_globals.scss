@@ -1,0 +1,43 @@
+@use 'helpers' as *;
+
+html {
+  scroll-padding-top: var(--header-height);
+}
+
+html:has(.burger[aria-expanded="true"]) {
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-family);
+  color: var(--color-white);
+  background-color: var(--color-background);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: fluid(32, 64);
+}
+
+h2 {
+  font-size: fluid(16, 18);
+}
+
+h3 {
+  font-size: fluid(18, 24);
+}
+
+h4 {
+  font-size: fluid(16, 20);
+}
+
+p {
+  font-size: fluid(14, 16);
+  color: var(--color-white-muted);
+}

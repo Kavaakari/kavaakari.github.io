@@ -1,0 +1,30 @@
+@use 'helpers' as *;
+
+$container-width: 1280;
+$container-padding-max: 32;
+$container-padding-min: 16;
+
+:root {
+  --font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-second: 'JetBrains Mono', monospace;
+
+  --color-background: #08090B;
+  --color-surface: #101216;
+  --color-surface-high: #181B21;
+
+  --color-border: #2B303B;
+
+  --color-white: #FFFFFF;
+  --color-white-accent: #E2E6ED;
+  --color-white-secondary: #C4CBD6;
+  --color-white-muted: #8E96A4;
+
+  --color-green: #10B981;
+
+  --border: #{rem(1)} solid var(--color-border);
+  --border-radius: #{fluid(8, 12)};
+
+  --container-padding-x: #{fluid($container-padding-min, $container-padding-max)};
+  --section-padding-y: #{fluid(48, 96)};
+  --header-height: #{fluid(70, 97)};
+}

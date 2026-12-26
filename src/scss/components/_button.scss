@@ -1,0 +1,32 @@
+@use '../helpers' as *;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  column-gap: rem(6);
+  padding: rem(12) rem(24);
+  border: var(--border);
+  border-color: transparent;
+  border-radius: var(--border-radius);
+  color: var(--color-background);
+  background-color: var(--color-white);
+
+  transition: background-color .3s ease;
+
+  @include hover {
+    background-color: var(--color-white-secondary);
+  }
+
+  &--secondary {
+    border: var(--border);
+    background-color: transparent;
+    color: inherit;
+
+    transition: border-color .3s ease, background-color .3s ease;
+
+    @include hover {
+      background-color: transparent;
+      border-color: var(--color-green);
+    }
+  }
+}

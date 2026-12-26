@@ -1,0 +1,7 @@
+@use '../helpers' as *;
+
+.stacks {
+  display: flex;
+  gap: fluid(4, 12);
+  flex-wrap: wrap;
+}

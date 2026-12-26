@@ -1,0 +1,29 @@
+{
+  "name": "kavaakari-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal portfolio website showcasing my frontend development projects and skills.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kavaakari/kavaakari.github.io.git"
+  },
+  "keywords": [],
+  "author": "Vladyslav Petruk",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Kavaakari/kavaakari.github.io/issues"
+  },
+  "homepage": "https://kavaakari.github.io/",
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "sass": "^1.108.2",
+    "vite": "^8.4.1"
+  }
+}

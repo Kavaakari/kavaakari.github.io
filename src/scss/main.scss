@@ -1,0 +1,20 @@
+@use 'normalize';
+@use 'fonts';
+@use 'variables';
+@use 'utils';
+@use 'globals';
+
+@use 'components/burger';
+@use 'components/menu';
+@use 'components/section-header';
+@use 'components/badge';
+@use 'components/button';
+@use 'components/stacks';
+
+@use 'blocks/header';
+@use 'blocks/hero';
+@use 'blocks/projects';
+@use 'blocks/experience';
+@use 'blocks/skills';
+@use 'blocks/contact';
+@use 'blocks/footer';
