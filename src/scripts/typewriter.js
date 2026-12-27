@@ -45,5 +45,5 @@ export const initTypeWriter = () => {
     setTimeout(type, speed)
   }
 
-  type()
+  requestAnimationFrame(type)
 }

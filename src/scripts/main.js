@@ -7,9 +7,9 @@ import { initTerminal } from "./terminal.js";
 import { initProjects } from "./projects.js";
 import { initCopy } from "./copy.js";
 
+initViewport()
 initMenu()
 initTypeWriter()
-initViewport()
 initTerminal()
 initProjects()
 initCopy()

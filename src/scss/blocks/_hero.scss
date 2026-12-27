@@ -12,10 +12,16 @@
 
   &__top {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: flex-start;
     gap: rem(16);
+
+    @include tablet-up {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
   }
 
   &__badge {
@@ -50,7 +56,7 @@
     align-items: flex-start;
     font-size: fluid(16, 20);
     column-gap: rem(4);
-    min-height: rem(48);
+    min-height: rem(56);
 
     &::before {
       flex-shrink: 0;

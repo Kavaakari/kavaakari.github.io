@@ -3,6 +3,8 @@ export const initViewport = () => {
 
   if (!viewport) return
 
+  let rafId = null
+
   const updateViewport = () => {
     const width = window.innerWidth
 
@@ -19,11 +21,20 @@ export const initViewport = () => {
     } else {
       deviceType = 'Ultrawide'
     }
-
-    viewport.textContent = `[${width}px] / [${deviceType}]`
+    
+    const nextText = `[${width}px] / [${deviceType}]`
+    if (viewport.textContent !== nextText) {
+      viewport.textContent = nextText
+    }
   }
 
   updateViewport()
   
-  window.addEventListener('resize', updateViewport)
+  window.addEventListener('resize', () => {
+    if (rafId) return
+    rafId = requestAnimationFrame(() => {
+      rafId = null
+      updateViewport()
+    })
+  })
 }
